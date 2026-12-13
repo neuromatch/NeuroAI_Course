@@ -22,7 +22,7 @@ jupyter_ui_poll==0.2.2
 tensorflow==2.8
 ffmpeg
 imageio-ffmpeg
-torchlens
+torchlens==3.0.3
 rsatoolbox==0.1.5
 vibecheck
 seaborn
